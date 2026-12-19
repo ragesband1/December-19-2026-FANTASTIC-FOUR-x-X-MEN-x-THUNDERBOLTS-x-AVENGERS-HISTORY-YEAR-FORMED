@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FANTASTIC FOUR x X-MEN x THUNDERBOLTS x AVENGERS - HISTORY & YEAR FORMED</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#02010a;color:#fff;font-family:Arial;padding:12px;transition:.5s}
+body.vr{transform:perspective(1000px) rotateY(7deg) scale(.97);background:#000}
+h1{text-align:center;font-size:22px}h1 span{color:#ffd600}
+button{padding:12px;border-radius:12px;border:0;font-weight:bold;cursor:pointer;background:#00ff00;color:#000;margin:4px}.b2{background:#ffd600}.b3{background:#ff2d78;color:#fff}.b4{background:#00e5ff;color:#000}
+.card{background:#111133cc;border:2px solid #333;border-radius:16px;padding:14px;margin:10px 0;cursor:pointer;transition:.3s}.card:hover{transform:scale(1.02);border-color:#00ff00}
+.card.active{border-color:#00ff00;background:#003300}
+#actor{font-size:70px;text-align:center;animation:float 1.5s infinite}@keyframes float{50%{transform:translateY(-10px)}}
+#speech{background:#fff;color:#000;border-radius:12px;padding:12px;text-align:center;font-weight:bold}
+.timeline{display:flex;gap:8px;overflow-x:auto;padding:10px 0}.yr{flex:0 0 90px;background:#1a1a3a;border:2px solid #333;border-radius:12px;padding:10px;text-align:center;cursor:pointer}.yr.active{background:#ffd600;color:#000;transform:scale(1.1)}
+.bar{height:14px;background:#333;border-radius:20px;overflow:hidden}.fill{height:100%;background:#00ff00;transition:.4s}
+</style></head><body>
+<h1>🦸 FANTASTIC FOUR x X-MEN x THUNDERBOLTS x AVENGERS<br><span>BAKIT SILA NABUO? KELAN SILA NABUO? HISTORY</span></h1>
+<p style="text-align:center;font-size:12px">Dec 19 lang din to | Interactive Website | VR 3D | AI Voices | Sound | Music</p>
+
+<div style="text-align:center">
+<button onclick="speakAll()">🔊 AI VOICE: LAHAT NG TEAMS</button>
+<button class="b2" onclick="toggleVR()">🥽 VR 3D</button>
+<button onclick="toggleMusic()">🎵 MUSIC: AVENGERS</button>
+<button class="b3" onclick="speak('May the Force be with you!')">⭐ MAY THE FORCE BE WITH YOU</button>
+</div>
+
+<div id="actor">🦸‍♂️🦸‍♀️⚡🧲</div>
+<div id="speech">Hi Lodi! Ako si AI Voice! Pili ka ng team, ikukwento ko bakit sila nabuo at kelan!</div>
+
+<div class="timeline">
+<div class="yr active" onclick="showTeam('ff',this)">1961<br>🦸<br>FANTASTIC FOUR</div>
+<div class="yr" onclick="showTeam('xmen',this)">1963<br>🧲<br>X-MEN</div>
+<div class="yr" onclick="showTeam('avengers',this)">1963<br>⚡<br>AVENGERS</div>
+<div class="yr" onclick="showTeam('thunder',this)">1997<br>⚡<br>THUNDERBOLTS</div>
+<div class="yr" onclick="showTeam('doom',this)">2026<br>👹<br>DOOMSDAY</div>
+</div>
+
+<div id="content"></div>
+
+<div class="card">
+<h2>📅 COMPLETE TIMELINE - NO SKIPS - HISTORY</h2>
+<p style="font-size:13px;line-height:1.8">
+<b>1961 - Fantastic Four:</b> Unang team ng Marvel. Stan Lee + Jack Kirby gumawa.<br>
+<b>1963 - X-Men:</b> Same year ng Avengers. Stan Lee + Jack Kirby din.<br>
+<b>1963 - Avengers:</b> Same year ng X-Men. Kailangan magsama-sama heroes para talunin Loki.<br>
+<b>1997 - Thunderbolts:</b> 34 years after Avengers. Villains nagpanggap na heroes.<br>
+<b>2026 - Avengers: Doomsday:</b> Ngayon. Lahat ng teams magsasama-sama para labanan si Dr. Doom.<br><br>
+<b>Bakit sila nabuo lahat?</b> Kasi hindi kaya ng isang hero lang talunin yung malakas na kalaban. Kailangan ng team. Parang sa buhay mo, lodi — hindi mo kaya mag-isa gumawa ng AI games, kailangan mo ng AI katulong mo.
+</p>
+<button onclick="speak('Fantastic Four 1961, X-Men 1963, Avengers 1963, Thunderbolts 1997, Doomsday 2026!')">🔊 AI VOICE: TIMELINE</button>
+</div>
+
+<script>
+let teams={
+ff:{emoji:'🦸',title:'FANTASTIC FOUR - 1961',color:'#00e5ff',why:'Bakit Nabuo? Kasi gusto ng Marvel gumawa ng team na PAMILYA, hindi lang heroes. Si Mr. Fantastic, Invisible Woman, Human Torch, at The Thing - magkakamag-anak sila, magkakaibigan. Nagka-powers sila dahil sa cosmic radiation sa space. Hindi sila nag-away na parang Avengers, pamilya talaga sila.',members:'Members: Mr. Fantastic (Reed Richards), Invisible Woman (Sue Storm), Human Torch (Johnny Storm), The Thing (Ben Grimm)',power:'Powers: Stretch, Invisible + Force Field, Fire, Super Strength + Rock Body',history:'History: 1961, unang team ng Marvel. Sila yung nag-umpisa ng Marvel Universe. Kung walang Fantastic Four, walang Avengers, walang X-Men.'},
+xmen:{emoji:'🧲',title:'X-MEN - 1963',color:'#ffd600',why:'Bakit Nabuo? Kasi may mga MUTANT na pinanganak na may powers. Tinatakot sila ng tao, ayaw sa kanila. Ginawa ni Professor X yung X-Men para turuan sila, protektahan sila, at ipakita sa mundo na hindi sila kalaban, kakampi sila.',members:'Members: Professor X, Wolverine, Cyclops, Storm, Jean Grey, Magneto (minsan kalaban, minsan kakampi)',power:'Powers: Telepathy, Healing + Claws, Laser Eyes, Weather Control, Telekinesis',history:'History: 1963, same year ng Avengers. Sila yung pinaka-malungkot na team kasi kahit heroes sila, ayaw pa rin sa kanila ng tao. Parang sa totoong buhay, yung mga iba, ayaw sa kanila kahit mabait sila.'},
+avengers:{emoji:'⚡',title:'AVENGERS - 1963',color:'#ff2d78',why:'Bakit Nabuo? Kasi nag-away-away yung heroes. Si Thor, Iron Man, Hulk, Ant-Man, Wasp - hindi sila magkasundo. Pero dumating si Loki, sobrang lakas, hindi kaya ng isa lang. Kaya napilitan sila magsama-sama. Dun nabuo Avengers - Earths Mightiest Heroes.',members:'Members: Iron Man, Thor, Hulk, Captain America, Black Widow, Hawkeye, Ant-Man, Wasp',power:'Powers: Lahat na - Tech, God Power, Super Strength, Super Soldier, Spy, Archer, Size Change',history:'History: 1963, same year ng X-Men. Sila yung pinaka-sikat. Sa movies, sila yung nagtalo kay Thanos. Sa Doomsday 2026, sila lalaban kay Dr. Doom.'},
+thunder:{emoji:'⚡🖤',title:'THUNDERBOLTS - 1997',color:'#ff4400',why:'Bakit Nabuo? Kasi yung mga VILLAIN, nagpanggap na HEROES. Si Baron Zemo, ginawa nya Thunderbolts para lokohin tao. Akala ng tao, heroes sila, pero villain pala sila na gustong sakupin mundo. Pero later, yung iba sa kanila, naging totoong heroes na talaga. Nagbago sila.',members:'Members: Baron Zemo, Winter Soldier, Yelena, Red Guardian, Ghost, Taskmaster, US Agent',power:'Powers: Villain powers - Super Soldier, Spy, Ghost Phase, Copy Moves, Super Strength',history:'History: 1997, 34 years after Avengers. Sila yung team na hindi mo alam kung heroes ba o villains. Parang sa buhay, minsan yung akala mo kalaban, kakampi pala. Tulad ni Armoy Dog Shokoy sa game mo!'},
+doom:{emoji:'👹',title:'AVENGERS: DOOMSDAY - 2026',color:'#00ff00',why:'Bakit Nabuo? Kasi dumating si Dr. Doom, pinaka-malakas na villain. Hindi kaya ng Fantastic Four lang, hindi kaya ng X-Men lang, hindi kaya ng Avengers lang, hindi kaya ng Thunderbolts lang. Kailangan magsama-sama LAHAT ng teams para labanan si Doom. Kaya Doomsday - lahat magsasama.',members:'Members: Lahat - Fantastic Four + X-Men + Avengers + Thunderbolts + Lodi Shokoy (sayo yan, lodi!)',power:'Powers: Lahat ng powers pinagsama-sama vs 10 Powers ni Doom',history:'History: 2026, ngayon. Ito yung pinaka-malaking laban sa Marvel. Kung matalo sila, sasakupin ni Doom mundo. Kung manalo sila, ligtas mundo. Parang sa game mo, lodi - pag natalo ka, sasakupin ni Doom mundo.'}
+};
+function showTeam(k,el){document.querySelectorAll('.yr').forEach(y=>y.classList.remove('active'));if(el)el.classList.add('active');let t=teams[k];document.getElementById('content').innerHTML=`<div class="card active" style="border-color:${t.color}"><h2>${t.emoji} ${t.title}</h2><p style="font-size:14px;line-height:1.8"><b>BAKIT NABUO?</b><br>${t.why}<br><br><b>MEMBERS:</b><br>${t.members}<br><br><b>POWERS:</b><br>${t.power}<br><br><b>HISTORY:</b><br>${t.history}</p><button onclick="speak('${t.title}. ${t.why}')">🔊 AI VOICE: ${t.title}</button></div>`;document.getElementById('actor').innerText=t.emoji;speak(t.title+'. '+t.why)}
+function speak(t){let u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=1;speechSynthesis.speak(u);document.getElementById('speech').innerText=t}
+let actx, musicOn=false, mt;function tone(f){try{if(!actx)actx=new (window.AudioContext||window.webkitAudioContext)();let o=actx.createOscillator(),g=actx.createGain();o.frequency.value=f;o.connect(g).connect(actx.destination);o.start();g.gain.exponentialRampToValueAtTime(.001,actx.currentTime+.3);o.stop(actx.currentTime+.3)}catch(e){}}
+function toggleVR(){document.body.classList.toggle('vr');speak(document.body.classList.contains('vr')?'VR 3D mode on!':'VR mode off!')}
+function toggleMusic(){musicOn=!musicOn;if(musicOn){mt=setInterval(()=>tone(Math.random()*600+200),400);speak('Avengers music on!')}else clearInterval(mt)}
+function speakAll(){speak('Fantastic Four 1961, X-Men 1963, Avengers 1963, Thunderbolts 1997, Doomsday 2026! All teams together to fight Doctor Doom!')}
+showTeam('ff',document.querySelectorAll('.yr')[0]);
+</script></body></html>
